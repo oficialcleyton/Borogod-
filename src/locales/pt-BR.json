@@ -1,0 +1,70 @@
+{
+  "common": {
+    "dashboard": "Painel",
+    "analysis": "Análise de IA",
+    "settings": "Configurações",
+    "logout": "Sair",
+    "save": "Salvar Alterações",
+    "saved": "Salvo com Sucesso!",
+    "loading": "Carregando...",
+    "tryAgain": "Tentar Novamente",
+    "all": "Todos",
+    "export": "Exportar"
+  },
+  "login": {
+    "title": "Borogodó",
+    "subtitle": "Insight Engine v2.0",
+    "realtime": "Análise em Tempo Real",
+    "realtimeDesc": "Insights instantâneos dos seus dados",
+    "secure": "Infraestrutura Segura",
+    "secureDesc": "Proteção de dados de nível empresarial",
+    "signIn": "Entrar com Google",
+    "terms": "Ao entrar, você concorda com os Termos de Serviço e a Política de Privacidade da Borogodó Industry."
+  },
+  "dashboard": {
+    "title": "Visão Geral do Painel",
+    "subtitle": "Insights em tempo real do Borogodó Insight Engine",
+    "revenue": "Receita Total",
+    "users": "Usuários Ativos",
+    "growth": "Taxa de Crescimento",
+    "health": "Saúde do Sistema",
+    "trends": "Tendências de Receita",
+    "performance": "Desempenho Mensal",
+    "distribution": "Distribuição por Categoria",
+    "transactions": "Transações Recentes",
+    "privacyActive": "Modo de Privacidade Ativo"
+  },
+  "analysis": {
+    "title": "Mecanismo de Análise de IA",
+    "subtitle": "Aproveite o Gemini 3 para descobrir padrões ocultos em seus dados",
+    "assistant": "Assistente de IA",
+    "placeholder": "Pergunte qualquer coisa sobre seus dados... (ex: 'Quais são as principais tendências de vendas?' ou 'Preveja a receita do próximo mês')",
+    "generate": "Gerar Insights",
+    "analyzing": "Analisando...",
+    "suggested": "Consultas Sugeridas",
+    "report": "Relatório de Insights",
+    "generatedBy": "Gerado pelo Borogodó Engine",
+    "savePdf": "Salvar como PDF",
+    "failed": "Falha na Análise",
+    "ready": "Pronto para Analisar",
+    "readyDesc": "Insira uma consulta à esquerda para iniciar a análise de seus dados de negócios baseada em IA."
+  },
+  "settings": {
+    "title": "Configurações e Ajustes",
+    "subtitle": "Gerencie suas preferências de plataforma e configuração em tempo real",
+    "privacy": "Proteção de Privacidade",
+    "privacyMode": "Modo de Privacidade",
+    "privacyDesc": "Ocultar PII (e-mails, nomes) no painel",
+    "encryption": "Criptografia de Dados",
+    "encryptionDesc": "Ativar criptografia de ponta a ponta para armazenamento",
+    "remoteConfig": "Configuração Remota",
+    "theme": "Tema Atual",
+    "features": "Sinalizadores de Recursos",
+    "notifications": "Notificações",
+    "emailReports": "Relatórios por E-mail",
+    "aiAlerts": "Alertas de Insights de IA",
+    "securityWarnings": "Avisos de Segurança",
+    "appearance": "Aparência",
+    "language": "Idioma"
+  }
+}
